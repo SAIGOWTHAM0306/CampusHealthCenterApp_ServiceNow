@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+    <sys_number action="INSERT_OR_UPDATE">
+        <category display_value="" name="u_doctor">u_doctor</category>
+        <maximum_digits>7</maximum_digits>
+        <number>1000</number>
+        <prefix>DOCT</prefix>
+        <sys_class_name>sys_number</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-08 15:07:15</sys_created_on>
+        <sys_id>609f36e6933f2210cce9f41add03d609</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>DOCT</sys_name>
+        <sys_package display_value="Campus Health Center App" source="2544386693732210cce9f41add03d61c">2544386693732210cce9f41add03d61c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Campus Health Center App">2544386693732210cce9f41add03d61c</sys_scope>
+        <sys_update_name>sys_number_609f36e6933f2210cce9f41add03d609</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-08 15:07:15</sys_updated_on>
+    </sys_number>
+</record_update>
